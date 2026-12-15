@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	github.com/pschlump/dbgo v1.0.6
-	github.com/pschlump/pluto v0.1.1
+	github.com/pschlump/pluto v0.1.33
 )
 
 require (

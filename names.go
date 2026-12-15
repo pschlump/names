@@ -407,7 +407,7 @@ func searchMapForParts(list map[string]bool, nameParts *[]string, nameCommas *[]
 		dbgo.Printf("partsFound %s, %(LF)\n", dbgo.SVar(partsFound))
 	}
 	for _, vv := range partsFound {
-		if foundIndex := g_lib.LocationInArray(vv, *nameParts); foundIndex >= 0 {
+		if foundIndex := g_lib.LocationInArray(*nameParts, vv); foundIndex >= 0 {
 			*nameParts = g_lib.RemoveAt(*nameParts, foundIndex)
 			if (*nameCommas)[foundIndex] && foundIndex != len(*nameCommas)-1 {
 				*nameCommas = g_lib.RemoveAt(*nameCommas, foundIndex+1)

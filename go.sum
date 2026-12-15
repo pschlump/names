@@ -10,8 +10,8 @@ github.com/pschlump/filelib v1.0.9 h1:t6tQzq9miej3UbBBhe9kHSmx7DCrFhnVrAiVOtOn57
 github.com/pschlump/filelib v1.0.9/go.mod h1:AOVRf/K+wXgWYhsOc4ioeadyH1ANE3zob/Pgo+hoGGQ=
 github.com/pschlump/json v0.0.0-20180316172947-0d2e6a308e08 h1:vlHZH1VS4Wt4C8Jk1y8C6UqnpT54RuKWkV8iRc9Bwp4=
 github.com/pschlump/json v0.0.0-20180316172947-0d2e6a308e08/go.mod h1:MyeKNxcsYS/AaCqIp6DgPdaE/4NVH49OJVCnQsRoevI=
-github.com/pschlump/pluto v0.1.1 h1:esmQjVVzBFKuehZU+mqVCRAFPY67LKSkac5g2oSfw1M=
-github.com/pschlump/pluto v0.1.1/go.mod h1:RNKidDF9tdbQrWrr3fZJ3j59vA9IqBchYuo2Y5map4E=
+github.com/pschlump/pluto v0.1.33 h1:GFioiUS7Nh8DN/uM9rXyKfAXyDz9lq3JdzEJY6VMWJw=
+github.com/pschlump/pluto v0.1.33/go.mod h1:RNKidDF9tdbQrWrr3fZJ3j59vA9IqBchYuo2Y5map4E=
 golang.org/x/sys v0.0.0-20210630005230-0f9fa26af87c/go.mod h1:oPkhp1MJrh7nUepCBck5+mAzfO9JrbApNNgaTdGDITg=
 golang.org/x/sys v0.0.0-20210927094055-39ccf1dd6fa6/go.mod h1:oPkhp1MJrh7nUepCBck5+mAzfO9JrbApNNgaTdGDITg=
 golang.org/x/sys v0.1.0 h1:kunALQeHf1/185U1i0GOB/fy1IPRDDpuoOOqRReG57U=
